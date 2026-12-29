@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Superstore case study | Michael Thomas</title>
+  <meta name="description" content="A Power BI practice project on the public Sample Superstore dataset: how heavy discounts led to $135.4K in losses.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="name" href="index.html">Michael Thomas</a>
+      <nav aria-label="Main">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#work">Work</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap case">
+    <a href="index.html#work">Back to all work</a>
+
+    <!-- 1. The business problem -->
+    <div><p class="tag">Practice project · Public dataset</p></div>
+    <h1>Where is this retailer losing money?</h1>
+    <p class="lead">Business scenario: sales are growing, but profit isn't keeping up. The VP of Operations wants to know where money is being lost and why. This practice project uses the public Sample Superstore dataset.</p>
+
+    <!-- 2. The headline finding -->
+    <div class="headline">
+      <strong>$135.4K</strong>
+      <p>lost on sales discounted by 30% or more. That equals 47% of total profit, from only 14% of order lines.</p>
+    </div>
+
+    <!-- 3. The dashboard -->
+    <h2>The dashboard</h2>
+    <div class="shots">
+      <figure>
+        <a href="images/superstore-products.png" target="_blank" rel="noopener"><img src="images/superstore-products.png" width="1165" height="652" alt="Dashboard page one: sales totals, the ten products that lost the most money, profit margin by discount level, and best-selling products."></a>
+        <figcaption>Page 1: which products and discount levels lose money. Select to enlarge.</figcaption>
+      </figure>
+      <figure>
+        <a href="images/superstore-regions.png" target="_blank" rel="noopener"><img src="images/superstore-regions.png" width="1165" height="647" alt="Dashboard page two: orders for one loss-making product, losses in Texas and Illinois, and heavily discounted sales compared with total sales by region."></a>
+        <figcaption>Page 2: where the heavy discounts happen. The Texas and Illinois chart covers the Central region only. Select to enlarge.</figcaption>
+      </figure>
+    </div>
+
+    <!-- 4. The full case study -->
+    <div class="study">
+      <h2>Data and approach</h2>
+      <p>The dataset has 9,994 order lines from 5,009 orders between 2014 and 2017, across four US regions and three product categories. I built a two-page Power BI dashboard covering losses company-wide, then in Central, the weakest region. "Heavy discount" means 30% or more.</p>
+
+      <h2>What I found</h2>
+      <h3>Heavy-discount losses jumped in 2017</h3>
+      <p>These sales lost between $28K and $31K a year from 2014 to 2016. In 2017 the loss reached $47.6K, up 52% on the year before and equal to 51% of that year's profit.</p>
+
+      <h3>In Central, the losses come from Texas and Illinois</h3>
+      <p>The regional manager says heavy discounts are needed to compete. But Central had the lowest profit margin of any region in 2017, at 5.13%, and the most heavy discounting: 27.7% of its order lines, against 16.2% in the next highest region.</p>
+      <p>Texas and Illinois are the only Central states that discount this heavily, and together they lost $38.3K. The region's other 11 states made a profit without heavy discounts, which challenges the manager's claim.</p>
+
+      <h3>One product shows the pattern</h3>
+      <p>The GBC DocuBind P400 binding machine made $2.5K on its one full-price sale, in Michigan. Two sales at 80% off, both in Texas, lost $5.6K combined. It only sold six times, so it's an example rather than proof, but the 1,393 heavily discounted order lines point the same way.</p>
+
+      <h2>What I'd recommend</h2>
+      <ol>
+        <li><strong>Cap discounts at 20% across the company.</strong> Heavily discounted sales brought in $362.8K but lost $135.4K. Even if every one of those sales disappeared, profit would have been about $135.4K higher.</li>
+        <li><strong>Require VP approval for any exception in Texas and Illinois.</strong> Each request should include a reason. Central's heavily discounted sales brought in $129.1K but lost $52.4K. The regional manager may push back on losing some authority.</li>
+      </ol>
+      <p>I'd test both for three months. For the cap, compare margin and sales with the same months last year. For Texas and Illinois, compare them with Central's other 11 states.</p>
+
+      <h2>Limitations</h2>
+      <ul>
+        <li><strong>Correlation, not causation.</strong> Heavy discounts and losses occur together, but the data can't prove one caused the other. The three-month test is designed to check this.</li>
+        <li><strong>No reasons for discounts.</strong> The data doesn't say why items were discounted, such as clearing old stock or matching a competitor. Requiring a reason would fill that gap.</li>
+        <li><strong>No cost or shipping data.</strong> Other factors, such as higher delivery costs in Texas and Illinois, can't be ruled out.</li>
+      </ul>
+
+      <!-- 5. Links -->
+      <h2>Project files</h2>
+      <ul>
+        <li><a href="https://github.com/M-Thomas0129/michael-thomas-data-portfolio/tree/HEAD/superstore-discount-analysis" target="_blank" rel="noopener">Power BI file and README on GitHub</a></li>
+        <li><a href="https://github.com/M-Thomas0129/michael-thomas-data-portfolio/blob/HEAD/superstore-discount-analysis/Case_Study.pdf" target="_blank" rel="noopener">Full case study (PDF)</a></li>
+      </ul>
+
+      <h2>Have a similar question about your business?</h2>
+      <p>Tell me what data you have and what you'd like to know.</p>
+      <a class="button" href="index.html#contact">Contact me</a>
+    </div>
+  </main>
+
+  <footer class="wrap">© 2026 Michael Thomas</footer>
+</body>
+</html>

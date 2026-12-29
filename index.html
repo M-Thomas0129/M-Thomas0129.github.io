@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Michael Thomas | Freelance Data Analyst</title>
+  <meta name="description" content="Michael Thomas is a freelance data analyst who builds Power BI dashboards, cleans up spreadsheets and writes SQL for businesses.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="name" href="#top">Michael Thomas</a>
+      <nav aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <div>
+        <h1>Find out what your data is telling you.</h1>
+        <p class="lead">I'm Michael, a freelance data analyst. I turn spreadsheets and databases into clear Power BI dashboards, so you can see what's working and what's costing you money.</p>
+        <div class="actions">
+          <a class="button" href="#contact">Contact me about a project</a>
+          <a class="text-link" href="#work">See my work</a>
+        </div>
+      </div>
+
+      <!-- Values read from the "Losing Profit with 30%+ Discounts" chart in the dashboard.
+           Bar scale: 210 points wide (-180 to +30), so width = value / 210. -->
+      <figure class="finding">
+        <table>
+          <caption>Big discounts turned sales into losses</caption>
+          <thead>
+            <tr><th scope="col">Discount</th><th scope="col"><span class="sr">Chart</span></th><th scope="col">Profit margin</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">0%</th><td><i class="gain" style="--w:14.05%"></i></td><td>29.5%</td></tr>
+            <tr><th scope="row">10%</th><td><i class="gain" style="--w:7.91%"></i></td><td>16.6%</td></tr>
+            <tr><th scope="row">20%</th><td><i class="gain" style="--w:5.63%"></i></td><td>11.8%</td></tr>
+            <tr><th scope="row">40%</th><td><i class="loss" style="--w:9.43%"></i></td><td>−19.8%</td></tr>
+            <tr><th scope="row">50%</th><td><i class="loss" style="--w:16.57%"></i></td><td>−34.8%</td></tr>
+            <tr><th scope="row">60%</th><td><i class="loss" style="--w:42.6%"></i></td><td>−89.5%</td></tr>
+            <tr><th scope="row">70%</th><td><i class="loss" style="--w:46.98%"></i></td><td>−98.7%</td></tr>
+            <tr><th scope="row">80%</th><td><i class="loss" style="--w:85.73%"></i></td><td>−180.0%</td></tr>
+          </tbody>
+        </table>
+        <figcaption>From my <a href="superstore.html">Superstore practice project</a>. Selected discount levels shown.</figcaption>
+      </figure>
+    </section>
+
+    <section class="band" id="services">
+      <div class="wrap">
+        <h2>How I can help</h2>
+        <div class="services">
+          <div>
+            <h3>Power BI dashboards</h3>
+            <p>Interactive reports that put your key numbers in one place, with filters for the dates, regions and products you care about.</p>
+          </div>
+          <div>
+            <h3>Data cleanup</h3>
+            <p>Messy spreadsheets and exports turned into tidy, consistent data you can rely on, using Excel, SQL or Python.</p>
+          </div>
+          <div>
+            <h3>Analysis and answers</h3>
+            <p>Bring me a business question. I'll dig into the data and explain what I find in plain English.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="work">
+      <h2>My work</h2>
+      <div class="projects">
+
+        <article class="card">
+          <img src="images/superstore-products.png" width="1165" height="652" alt="Superstore Power BI dashboard showing sales totals, products that lose money and profit margin by discount level.">
+          <div class="card-text">
+            <p class="tag">Practice project · Public dataset</p>
+            <h3><a href="superstore.html">Where is this retailer losing money?</a></h3>
+            <p>Heavily discounted sales lost <strong>$135.4K</strong>, equal to 47% of total profit. I traced where the losses came from and what to change first.</p>
+            <p class="tools">Power BI</p>
+            <span class="more" aria-hidden="true">Read the case study</span>
+          </div>
+        </article>
+
+        <!-- TO ADD A PROJECT:
+             1. Copy superstore.html, rename it, and change the text.
+             2. Put a screenshot in the images folder.
+             3. Copy the card below out of this comment and fill it in.
+
+        <article class="card">
+          <img src="images/YOUR-IMAGE.png" alt="Describe the screenshot">
+          <div class="card-text">
+            <p class="tag">Practice project · Public dataset</p>
+            <h3><a href="YOUR-PAGE.html">The business question</a></h3>
+            <p>Your headline finding, with <strong>a number</strong>.</p>
+            <p class="tools">Tools used</p>
+            <span class="more" aria-hidden="true">Read the case study</span>
+          </div>
+        </article>
+        -->
+
+      </div>
+    </section>
+
+    <section class="wrap about" id="about">
+      <div>
+        <h2>About me</h2>
+        <p>I'm a data analyst who likes getting from a pile of raw data to a clear answer. I clean the data, build the model, design the dashboard and point out what matters.</p>
+        <p>I keep my work simple to read, because a dashboard only helps if people actually use it.</p>
+      </div>
+      <div>
+        <h2>Tools I use</h2>
+        <dl>
+          <dt>Dashboards</dt><dd>Power BI, Excel</dd>
+          <dt>Databases</dt><dd>SQL, SQL Server Management Studio, Oracle SQL Developer</dd>
+          <dt>Data preparation</dt><dd>Python (pandas), data modeling</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <h2>Have a project in mind?</h2>
+        <p>Tell me what data you have and what you'd like to know.</p>
+        <a class="email" href="mailto:mike.the.thomas10@gmail.com?subject=Project%20inquiry">mike.the.thomas10@gmail.com</a>
+        <button class="copy" type="button" aria-live="polite">Copy email address</button>
+        <a href="https://www.linkedin.com/in/michael-thomas-484054381/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+        <a href="https://github.com/M-Thomas0129/michael-thomas-data-portfolio" target="_blank" rel="noopener">See my portfolio on GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">© 2026 Michael Thomas</footer>
+
+  <script>
+    // "Copy email address" button, for visitors without an email app set up
+    const copyButton = document.querySelector('.copy');
+    copyButton.addEventListener('click', async () => {
+      const email = document.querySelector('.email');
+      try {
+        await navigator.clipboard.writeText(email.textContent.trim());
+        copyButton.textContent = 'Copied';
+      } catch {
+        getSelection().selectAllChildren(email);
+        copyButton.textContent = 'Press Ctrl+C to copy';
+      }
+      setTimeout(() => { copyButton.textContent = 'Copy email address'; }, 2500);
+    });
+  </script>
+</body>
+</html>
