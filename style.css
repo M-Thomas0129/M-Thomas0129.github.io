@@ -1,4 +1,3 @@
-/* Change the site's colors here */
 :root {
   color-scheme: dark;
   --bg: #18212d;          /* page background */
@@ -103,6 +102,15 @@ nav a:hover { text-decoration: underline; }
 .study li { margin-top: .625rem; }
 .study p + p, .study ol + p { margin-top: 1rem; }
 .study ul, .study ol { padding-left: 1.25rem; }
+.model { margin-top: 1.75rem; }
+.model svg { display: block; width: 100%; max-width: 32rem; height: auto; }
+.model path { fill: none; stroke: var(--muted); stroke-width: 1.5; }
+.model rect { fill: var(--band); stroke: var(--line); }
+.model .fact rect { fill: var(--accent); stroke: none; }
+.model text { fill: var(--ink); font-size: 16px; font-weight: 600; text-anchor: middle; }
+.model .sub { fill: var(--muted); font-size: 13px; font-weight: 400; }
+.model .fact text { fill: var(--deep); }
+.model figcaption { margin-top: .625rem; font-size: .9375rem; color: var(--muted); }
 .study .button { display: inline-block; margin-top: 1.25rem; }
 
 /* About */
@@ -136,3 +144,4 @@ footer { padding-block: 1.5rem; font-size: .875rem; color: var(--muted); }
 }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
