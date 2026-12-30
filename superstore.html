@@ -57,6 +57,22 @@
       <h2>Data and approach</h2>
       <p>The dataset has 9,994 order lines from 5,009 orders between 2014 and 2017, across four US regions and three product categories. I built a two-page Power BI dashboard covering losses company-wide, then in Central, the weakest region. "Heavy discount" means 30% or more.</p>
 
+      <h3>How I organized the data</h3>
+      <p>The data came as one large table. I used Power Query to split it into a star schema: one central table of sales, linked to separate tables for products, locations, dates and customers. Each detail is stored in one place, so the filters work the same way across the dashboard and the file is easier to maintain.</p>
+      <figure class="model">
+        <svg viewBox="0 0 420 300" role="img" aria-label="Star schema diagram: a central Sales table linked to Products, Date, Location and Customers tables.">
+          <path d="M75 32 L210 150 L345 32 M75 268 L210 150 L345 268"/>
+          <g class="dim">
+            <rect x="1" y="1" width="150" height="62" rx="6"/><text x="76" y="27">Products</text><text class="sub" x="76" y="47">Name, category</text>
+            <rect x="269" y="1" width="150" height="62" rx="6"/><text x="344" y="27">Date</text><text class="sub" x="344" y="47">Year</text>
+            <rect x="1" y="237" width="150" height="62" rx="6"/><text x="76" y="263">Location</text><text class="sub" x="76" y="283">Region, state</text>
+            <rect x="269" y="237" width="150" height="62" rx="6"/><text x="344" y="263">Customers</text><text class="sub" x="344" y="283">Who ordered</text>
+          </g>
+          <g class="fact"><rect x="120" y="115" width="180" height="70" rx="6"/><text x="210" y="145">Sales</text><text class="sub" x="210" y="166">Sales, profit, discount</text></g>
+        </svg>
+        <figcaption>The data model, simplified.</figcaption>
+      </figure>
+
       <h2>What I found</h2>
       <h3>Heavy-discount losses jumped in 2017</h3>
       <p>These sales lost between $28K and $31K a year from 2014 to 2016. In 2017 the loss reached $47.6K, up 52% on the year before and equal to 51% of that year's profit.</p>
